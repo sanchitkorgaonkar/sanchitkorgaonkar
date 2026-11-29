@@ -9,7 +9,7 @@ description: "What Sanchit Korgaonkar is reading and listening to on AI-native o
   {% set tab = "library" %}{% include "partials/writing-tabs.njk" %}
   <span class="m-eyebrow">Reading, listening and notes</span>
   <h1>Library</h1>
-  <p class="m-lede">What I'm reading and listening to, tested against what I've built, plus my own shorter notes. Each one is tied to a layer.</p>
+  <p class="m-lede">What I'm reading and listening to, tested against what I've built with my inputs. Each one is tied to a layer.</p>
   <div class="m-filter" role="group" aria-label="Filter the library" data-lib-filter>
     <button type="button" class="m-chip" data-filter="all" aria-pressed="true">All</button>
     {% for l in layers %}<button type="button" class="m-chip" data-filter="{{ l.key }}" aria-pressed="false">{{ l.n }} · {{ l.name }}</button>{% endfor %}
